@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simulasi Sistem Terdistribusi - Tauri</title>
+    <script src="/main.js" defer></script>
+  </head>
+
+  <body>
+    <main class="container">
+      <h1>Simulasi Sistem Terdistribusi</h1>
+      <p class="subtitle">Visualisasi Real-time dengan Tauri + Tokio</p>
+
+      <div class="buttons-group">
+        <button id="btn-req-res" class="btn btn-primary">Request-Response</button>
+        <button id="btn-pub-sub" class="btn btn-primary">Publish-Subscribe</button>
+        <button id="btn-clear" class="btn btn-secondary">Clear Output</button>
+      </div>
+
+      <div class="terminal">
+        <div class="terminal-header">
+          <span>Output Terminal</span>
+          <span id="status" class="status-badge">Ready</span>
+        </div>
+        <div id="output" class="terminal-output"></div>
+      </div>
+    </main>
+  </body>
+</html>
